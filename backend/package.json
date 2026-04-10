@@ -1,0 +1,20 @@
+{
+  "name": "alumniOS-backend",
+  "version": "1.0.0",
+  "description": "AlumniOS constraint-based micro-mentorship backend",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "db:init": "psql -U postgres -d alumni_mentorship -f schema.sql"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "pg": "^8.20.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
